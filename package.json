@@ -1,0 +1,13 @@
+{
+  "name": "laravel_hoteles",
+  "version": "1.0.0",
+  "description": "Aplicacion en la nube para hoteles",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
